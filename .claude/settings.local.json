@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($env:Path = \"D:\\\\Flutter\\\\flutter\\\\bin;\" + $env:Path; flutter run -d emulator-5554 --debug 2>&1 | Select-Object -First 80)",
+      "PowerShell($env:Path = \"D:\\\\Flutter\\\\flutter\\\\bin;\" + $env:Path; flutter run -d emulator-5554 --debug 2>&1 | Select-Object -First 120)",
+      "PowerShell($env:Path = \"D:\\\\Flutter\\\\flutter\\\\bin;\" + $env:Path; Set-Location \"e:\\\\!PROJEKTY\\\\FizjoAPP\\\\mobile\\\\fizjoapp\\\\android\"; .\\\\gradlew.bat --stop 2>&1 | Select-Object -Last 20)",
+      "PowerShell($env:Path = \"D:\\\\Flutter\\\\flutter\\\\bin;\" + $env:Path; Set-Location \"e:\\\\!PROJEKTY\\\\FizjoAPP\\\\mobile\\\\fizjoapp\"; flutter clean)",
+      "PowerShell($env:Path = \"D:\\\\Flutter\\\\flutter\\\\bin;\" + $env:Path; flutter pub get)",
+      "PowerShell($env:Path = \"D:\\\\Flutter\\\\flutter\\\\bin;\" + $env:Path; flutter run -d emulator-5554 --debug 2>&1 | Select-Object -First 150)",
+      "PowerShell($env:Path = \"D:\\\\Flutter\\\\flutter\\\\bin;\" + $env:Path; Set-Location \"e:\\\\!PROJEKTY\\\\FizjoAPP\\\\mobile\\\\fizjoapp\"; flutter clean; flutter pub get)"
+    ]
+  }
+}
